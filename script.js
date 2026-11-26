@@ -2,10 +2,10 @@
 // For 10DLC approval, legalName must match the legal business name registered
 // with The Campaign Registry (exactly as on your EIN / IRS paperwork).
 const SITE = {
-  legalName: {{LEGAL_NAME_JS}},
-  email: {{EMAIL_JS}},
-  phone: {{PHONE_JS}},
-  address: {{ADDRESS_JS}}
+  legalName: "Sanja Kojic PA",
+  email: "sanja.kojic@vestsuccess.com",
+  phone: "(954) 789-8843",
+  address: "2200 NE 33RD AVE Apt 6H, Fort Lauderdale, FL 33305"
 };
 // ==============================================================================
 
