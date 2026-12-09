@@ -1,6 +1,6 @@
 // ===== Site settings: edit these to update business info across ALL pages =====
-// For 10DLC approval, legalName must match the legal business name registered
-// with The Campaign Registry (exactly as on your EIN / IRS paperwork).
+// For texting approval, legalName must match the legal business name on your
+// toll-free verification (exactly as on your EIN / IRS paperwork).
 const SITE = {
   legalName: "Sanja Kojic PA",
   email: "sanja.kojic@vestsuccess.com",
@@ -18,7 +18,10 @@ if (SITE.email) $$(".js-email").forEach(el => {
   el.href = "mailto:" + SITE.email;
 });
 if (SITE.phone) $$(".js-phone").forEach(el => {
-  el.innerHTML = `<a href="tel:${SITE.phone.replace(/[^\d+]/g, "")}">${SITE.phone}</a>`;
+  const a = document.createElement("a");
+  a.href = "tel:" + SITE.phone.replace(/[^\d+]/g, "");
+  a.textContent = SITE.phone;
+  el.replaceChildren(a);
 });
 if (SITE.address) $$(".js-address").forEach(el => (el.textContent = SITE.address));
 
@@ -67,8 +70,8 @@ if (form) {
       `Name: ${f.get("name")}\nEmail: ${f.get("email")}\nMobile: ${f.get("phone") || "-"}\n` +
       `Company / Role: ${f.get("company") || "-"}\nI am: ${f.get("type")}\n\n${f.get("message")}\n\n` +
       `--- SMS consent ---\n` +
-      `Recruiting/account texts: ${yn(f.get("sms_consent_service"))}\n` +
-      `Job alerts/promotional texts: ${yn(f.get("sms_consent_marketing"))}\n` +
+      `Career/account texts: ${yn(f.get("sms_consent_service"))}\n` +
+      `Career alerts/promotional texts: ${yn(f.get("sms_consent_marketing"))}\n` +
       `Submitted: ${new Date().toISOString()} from ${location.href}`;
     window.location.href =
       `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
