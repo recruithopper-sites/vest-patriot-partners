@@ -1,6 +1,6 @@
 # VEST Patriot Partners Website
 
-Agent careers website for VEST Patriot Partners, a life insurance agency. Live at https://vest-patriot-partners.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on December 9, 2026.
+Agent careers website for VEST Patriot Partners, a life insurance agency. Live at https://vest-patriot-partners.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on December 18, 2026.
 
 ## Editing without a computer setup
 
@@ -28,7 +28,7 @@ The site includes what carriers and The Campaign Registry check for:
 - **SMS Terms & Conditions** (`terms.html`) with program description, frequency, rates, STOP/HELP, carrier disclaimer and contact info.
 - **Business contact info** in the contact section and on both legal pages.
 
-The legal name must match your registered brand exactly: **Sanja Kojic PA**.
+The legal name must match your registered brand exactly: **VEST PATRIOT PARTNERS**.
 
 Campaign fields you can paste into Telnyx:
 
