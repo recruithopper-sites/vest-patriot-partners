@@ -2,7 +2,7 @@
 // For texting approval, legalName must match the legal business name on your
 // toll-free verification (exactly as on your EIN / IRS paperwork).
 const SITE = {
-  legalName: "VEST PATRIOT PARTNERS",
+  legalName: "VEST PATRIOT PARTNERS LLC",
   email: "sanja.kojic@vestsuccess.com",
   phone: "(954) 789-8843",
   address: "2200 NE 33RD AVE Apt 6H, Fort Lauderdale, FL 33305"

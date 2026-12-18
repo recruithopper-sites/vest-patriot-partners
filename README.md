@@ -28,7 +28,7 @@ The site includes what carriers and The Campaign Registry check for:
 - **SMS Terms & Conditions** (`terms.html`) with program description, frequency, rates, STOP/HELP, carrier disclaimer and contact info.
 - **Business contact info** in the contact section and on both legal pages.
 
-The legal name must match your registered brand exactly: **VEST PATRIOT PARTNERS**.
+The legal name must match your registered brand exactly: **VEST PATRIOT PARTNERS LLC**.
 
 Campaign fields you can paste into Telnyx:
 
